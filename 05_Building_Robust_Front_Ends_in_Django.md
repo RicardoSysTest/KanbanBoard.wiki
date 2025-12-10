@@ -45,14 +45,14 @@ What we need to do now is make sure that our template, and Django per se, recogn
   </head>
   <h1>These are the notes</h1>
   <ul>
-    {% for note in notes %}
+    {% for note in notelist %}
     <li class="note-li">{{note.title}}</li>
     {% endfor %}
   </ul>
 </html>
 
 ```
-I'm going to refresh this. And there you go. Now the notes are red because the CSS is being rendered and used in this file. If we open the inspector here, we can see here that the head is appearing. We have the href here being correctly rendered, and then each note here has the class that has the attribute of color red. If you hover this href, you'll notice that this is actually a link. So let's go here. Let's copy this, and then we can replace it here. And there you go. As you can see here, this is the file we just created. So actually, Django is locating the file, and loading it automatically into the templates. There you go. Now you can use CSS in all your templates.
+Now the notes are red because the CSS is being rendered and used in this file. If we open the inspector here, we can see here that the head is appearing. We have the href here being correctly rendered, and then each note here has the class that has the attribute of color red. If you hover this href, you'll notice that this is actually a link. So let's go here. Let's copy this, and then we can replace it here. And there you go. As you can see here, this is the file we just created. So actually, Django is locating the file, and loading it automatically into the templates. There you go. Now you can use CSS in all your templates.
 
 
 ## An HTML Skeleton: How to set up a base structure to every Django template
@@ -76,7 +76,7 @@ In the body of the HTML we add the command `{% block content%}`, you can call th
 {% block content %}
   <h1>These are the notes</h1>
   <ul>
-    {% for note in notes %}
+    {% for note in notelist %}
     <li class="note-li">{{note.title}}</li>
     {% endfor %}
   </ul>
